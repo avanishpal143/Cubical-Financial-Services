@@ -1,4 +1,3 @@
 {
-  "outputDirectory": "website",
-  "cleanUrls": true
+  "outputDirectory": "website"
 }
