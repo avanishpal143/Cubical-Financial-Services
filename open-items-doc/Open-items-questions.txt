@@ -1,0 +1,223 @@
+﻿Cubical Fin website: placeholder and information request list
+Cubical Financial Services Limited. Prepared on 30 November 2026.
+1. Purpose and summary
+Some parts of the website are shown as placeholders because the information is not yet available. Each placeholder appears on the page as a pale blue box with a dashed border and text in square brackets. This document lists every placeholder, the page it is on, and exactly what we need to replace it.
+• 14 placeholders to fill (sections 2 to 5).
+• 10 facts and approvals to confirm (section 6).
+• Photographs, logos and documents to supply (sections 7 and 8).
+Please reply item by item using the numbers in the first column. The Status column is for tracking.
+2. Company pages
+No.
+	Page
+	What shows on the page now
+	What we need
+	Who can provide
+	Status
+	1
+	Our Company: Management Team (8 cards)
+	[PLACEHOLDER: photo] and [PLACEHOLDER: name and designation], repeated for eight cards
+	For each member of the management team:
+Full name and designation
+A clear portrait photo (high resolution, plain background)
+Optional: one line about the person
+Tell us if fewer than eight cards are needed
+	Client / HR
+	Open
+	2
+	Our Company: Our Clients and Partners
+	[PLACEHOLDER: running strip of client and partner logos, to be added]
+	Logo files (PNG or SVG, transparent background) of clients and partners, with written permission to show them
+	Client
+	Open
+	3
+	Home: Our Valued Channel Partners
+	[PLACEHOLDER: more channel partner logos, to be added] (the Manipurti logo is already shown)
+	Logo files of any other channel partners, with permission to show them
+	Client
+	Open
+	3. Products
+No.
+	Page
+	What shows on the page now
+	What we need
+	Who can provide
+	Status
+	4
+	Products: Personal Loan
+	[PLACEHOLDER: loan amount, tenure and interest rate, to be added]
+	Minimum and maximum loan amount
+Tenure range
+Interest rate or range
+Processing fee and other charges, if any
+	Client / Manipurti team
+	Open
+	5
+	Products: Personal Loan
+	[PLACEHOLDER: Manipurti app logo, to be added] (next to the Apply Now button)
+	Manipurti app logo file (PNG or SVG). The Apply Now button already opens manipurti.in
+	Client / Manipurti team
+	Open
+	6
+	Products: Business Loan
+	[PLACEHOLDER: loan amount, tenure, interest rate and documents needed, to be added]
+	Minimum and maximum loan amount
+Tenure range for short term and long term loans
+Interest rate or range and charges
+Who is eligible
+List of documents needed
+	Client
+	Open
+	7
+	Products: Business Loan
+	[PLACEHOLDER: Google Form link for the Apply Now button]
+	The live Google Form link for business loan applications
+	Client
+	Open
+	8
+	Products: EV Financing
+	[PLACEHOLDER: vehicle models, down payment and tenure, to be added]
+	Which vehicles are covered (e-rickshaws, e-scooters, e-three wheelers) and the models
+Usual down payment
+Tenure range and rate
+	Client
+	Open
+	9
+	Products: EV Financing
+	[PLACEHOLDER: Google Form link for the Apply Now button]
+	The live Google Form link for EV financing applications
+	Client
+	Open
+	10
+	Products: Financial Services
+	[PLACEHOLDER: list of financial services offered, to be added]
+	The actual list of financial services, with a few lines on each
+	Client
+	Open
+	11
+	Products: Financial Services
+	[PLACEHOLDER: form link for the Apply Now button]
+	The form link for financial services enquiries
+	Client
+	Open
+	4. Investor Relations
+No.
+	Page
+	What shows on the page now
+	What we need
+	Who can provide
+	Status
+	12
+	Investor Relations: Disclosures Under Regulation 46 and 62 of Listing Regulations
+	[PLACEHOLDER: disclosures under Regulation 46 and 62 of the Listing Regulations, to be added]
+	The disclosures the company publishes under Regulations 46 and 62 of the SEBI Listing Regulations (documents or links)
+	Company Secretary
+	Open
+	13
+	Investor Relations: Financials of Subsidiary
+	[PLACEHOLDER: financials of subsidiary, to be added if the company has one]
+	The subsidiary's financial statements, or confirmation that there is no subsidiary (then the page and menu item can be removed)
+	Company Secretary / CFO
+	Open
+	5. Contact Us
+No.
+	Page
+	What shows on the page now
+	What we need
+	Who can provide
+	Status
+	14
+	Contact Us: Customer Complaints
+	[NEEDED FROM USER: customer complaint contact]
+	Name, phone number and e-mail of the person or desk that takes customer complaints
+	Client
+	Open
+	6. Facts and approvals to confirm
+These are not placeholders. The text is already on the site, but it may be wrong or out of date, or it was written by us and needs your approval.
+No.
+	Where on the site
+	What to confirm
+	Who can provide
+	Status
+	15
+	Investor Relations: Board of Directors (List of Directors)
+	The list still shows Mr. Ashwani Kr. Gupta as Managing Director, while Contact Us and Our Company show Manoj Agrawal as Managing Director. Please send the current list of directors and their designations.
+	Client / Company Secretary
+	Open
+	16
+	Investor Relations: Board of Directors (Independent Directors)
+	Document titles read "Familirasation programme". The correct spelling is "Familiarisation". Can the titles be corrected?
+	Client
+	Open
+	17
+	Contact Us and public notice
+	Shareholder phone 9956256356 and Managing Director phone 9625955356: are both correct? Is the Investor Grievance officer (Prakash Chand Sharma, 011-47057757) still correct?
+	Client
+	Open
+	18
+	Contact Us
+	Share Transfer Agent details (Beetal Financial & Computer Services Pvt. Ltd., address and phone 011-29961281): still current?
+	Company Secretary
+	Open
+	19
+	Home pop-up (Public Notice)
+	Confirm the official channels listed in the notice: website www.cubicalfin.com; e-mails investor@cubicalfin.com, md@cubicalfin.com and cubfinser@yahoo.com; phone 011-47057757. Add a support hours line and a fraud reporting e-mail if the company wants them shown.
+	Client
+	Open
+	20
+	Partnership pages
+	Exact registered spelling of "Consider Done EV Mobility LLP".
+	Client
+	Open
+	21
+	Our Company, Growth Story and Home
+	Figures used: "35 years", "More than 2000 customers", NBFC registration number 14.00129 and "BSE Mainboard listed company". Confirm they can be published.
+	Client
+	Open
+	22
+	Investor Relations: Investor Zone
+	A document is named "Notice_Final 21.05.2026" (preferential issue of shares). Check the date and confirm it should be public.
+	Company Secretary
+	Open
+	23
+	All text written by us
+	Please read and approve: product page explanations, Home slides and Why Choose Us, Our Company (About, Mission, Vision), Growth Story, menu descriptions and statements such as "our team will get in touch with you". Correct anything that does not match how the company works.
+	Client
+	Open
+	24
+	Home: Frequently Asked Questions
+	This section is written but hidden from the page. Confirm whether to show it.
+	Client
+	Open
+	7. Photographs, logos and files
+Item
+	What we need
+	Photographs
+	The site currently uses free stock photographs on the cards (Products, About Us, Investor Relations) and on Growth Story. Send the company's own photographs of the office, team, customers and events to replace them.
+	Logo and favicon
+	The vector logo of Cubical Fin and a square favicon, if different from the ones already in use.
+	Team photographs
+	Written confirmation that the director photographs on the site can be used.
+	Brand guide
+	Brand colours and fonts, if the company has a guide.
+	8. Investor Relations documents to keep up to date
+The investor pages carry documents. After each filing, please send the new files so they can be added.
+Item
+	What we need
+	Annual Reports
+	Latest annual report and AGM notice after each year end.
+	Quarterly Results
+	Results and board meeting notices after each quarter.
+	Share Holding Pattern
+	The pattern for each quarter.
+	Annual Return and Secretarial Compliance Report
+	Latest year's filing.
+	KYC, PAN and nomination
+	Current forms and any new SEBI circular.
+	Board committees
+	Current composition of each committee.
+	Policies and codes
+	Any new or updated policy.
+	9. How the site marks missing items
+• [PLACEHOLDER: ...] means information or a file is to be added.
+• [NEEDED FROM USER: ...] means a detail has to come from the client.
+• Once an item is supplied, the box is replaced with the real content.
