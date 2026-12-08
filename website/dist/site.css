@@ -4909,8 +4909,8 @@ body:has(.page-banner) .section__title::after {
 
 @media (min-width: 1024px) {
   .site-footer__top {
-    grid-template-columns: 1.6fr repeat(3, minmax(0, 1fr));
-    gap: 3rem;
+    grid-template-columns: 1.6fr repeat(4, minmax(0, 1fr));
+    gap: 2rem;
   }
 }
 
